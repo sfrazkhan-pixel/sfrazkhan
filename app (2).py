@@ -3,8 +3,8 @@ import pickle
 import numpy as np
 
 # Model, imputer aur scaler load karein
-with open("knnmodel.pkl", "rb") as f:
-    saved = pickle.load(f)
+with open("KNNmodel.pkl", "rb") as f:
+    model = pickle.load(f)
 
 model = saved["model"]
 imputer = saved["imputer"]
